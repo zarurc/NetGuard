@@ -6,6 +6,8 @@
     android:orientation="vertical"
     android:paddingTop="4dp"
     android:paddingBottom="4dp"
+    android:paddingEnd="8dp"
+    android:paddingRight="8dp"
     tools:context=".ActivityLog">
 
     <!-- Row 1: time, app icon, app name, connection type, screen state -->
@@ -17,8 +19,9 @@
 
         <TextView
             android:id="@+id/tvTime"
-            android:layout_width="54dp"
+            android:layout_width="68dp"
             android:layout_height="wrap_content"
+            android:singleLine="true"
             android:textAppearance="@style/TextMono" />
 
         <ImageView
@@ -58,8 +61,8 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:layout_marginStart="54dp"
-        android:layout_marginLeft="54dp"
+        android:layout_marginStart="68dp"
+        android:layout_marginLeft="68dp"
         android:gravity="center_vertical">
 
         <TextView
@@ -109,8 +112,8 @@
         android:id="@+id/tvOrganization"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginStart="54dp"
-        android:layout_marginLeft="54dp"
+        android:layout_marginStart="68dp"
+        android:layout_marginLeft="68dp"
         android:textAppearance="@style/TextSmall"
         android:textColor="?android:attr/textColorSecondary"
         android:textSize="10sp"
@@ -120,8 +123,8 @@
         android:id="@+id/tvData"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginStart="54dp"
-        android:layout_marginLeft="54dp"
+        android:layout_marginStart="68dp"
+        android:layout_marginLeft="68dp"
         android:textAppearance="@style/TextSmall" />
 
 </LinearLayout>
