@@ -19,8 +19,12 @@ package eu.faircode.netguard;
     Copyright 2015-2026 by Marcel Bokhorst (M66B)
 */
 
+import android.app.Dialog;
 import android.os.Bundle;
+import android.preference.Preference;
 import android.preference.PreferenceFragment;
+import android.preference.PreferenceScreen;
+import android.view.View;
 
 public class FragmentSettings extends PreferenceFragment {
 
@@ -28,5 +32,21 @@ public class FragmentSettings extends PreferenceFragment {
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         addPreferencesFromResource(R.xml.preferences);
+    }
+
+    @Override
+    public boolean onPreferenceTreeClick(PreferenceScreen preferenceScreen, Preference preference) {
+        // Nested PreferenceScreens open in their own full-screen dialog window,
+        // which needs its own status bar background under edge-to-edge
+        if (preference instanceof PreferenceScreen) {
+            Dialog dialog = ((PreferenceScreen) preference).getDialog();
+            if (dialog != null && dialog.getWindow() != null) {
+                ApplicationEx.applyStatusBarBackground(getActivity(), dialog.getWindow());
+                View content = dialog.findViewById(android.R.id.content);
+                if (content != null)
+                    ApplicationEx.applyContentBackground(getActivity(), content);
+            }
+        }
+        return super.onPreferenceTreeClick(preferenceScreen, preference);
     }
 }

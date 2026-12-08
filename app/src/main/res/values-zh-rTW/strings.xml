@@ -205,7 +205,6 @@
     <string name="msg_queue">NetGuard 正在忙</string>
     <string name="msg_update">有更新版本，請點選下載</string>
     <string name="msg_usage">您可以點選 app 旁邊的圖示以允許 (綠色) 或禁止 (紅色)  app 存取 Wi-Fi 或行動網路</string>
-    <string name="msg_fairemail">如果您安裝 NetGuard 是為了保護您的隱私，那麼您對 <a href="https://email.faircode.eu/">FairEmail</a> 也許會感興趣，那是一種開原的、對隱私友善的 email app。</string>
     <string name="msg_whitelist">預設允許存取網際網路 (黑名單模式)，這可以在設置中更改</string>
     <string name="msg_push">收到的 (推送) 訊息通常由系統元件 Play 服務所處理，那預設允許存取網際網路</string>
     <string name="msg_system">您可在進階選項中啟用所有 (包含系統) apps 之管理</string>

@@ -204,7 +204,6 @@ Din acest motiv, va rugăm să permiteți conexiunea VPN în caseta de dialog ur
     <string name="msg_queue">NetGuard este ocupat</string>
     <string name="msg_update">Actualizare disponibilă, atingeți pentru a descărca</string>
     <string name="msg_usage">Puteți permite (verzui) sau bloca (roșiatic) accesul la internet prin Wi-Fi sau date mobile atingând iconițele din dreptul unei aplicații</string>
-    <string name="msg_fairemail">Dacă ați instalat NetGuard pentru a vă proteja intimitatea, poate vă interesează și <a href="https://email.faircode.eu/">FairEmail</a>, o aplicație client de e-mail cu sursă deschisă, prietenoasă cu intimitatea</string>
     <string name="msg_whitelist">Accesul la internet este permis în mod implicit (modul listă neagră), acest lucru poate fi schimbat în meniul setări</string>
     <string name="msg_push">Mesajele \"push\" sunt de obicei gestionate de componentele de sistem ale serviciilor Google Play. cărora le este permis în mod implicit accesul la internet</string>
     <string name="msg_system">Gestionarea aplicațiilor de sistem se activează din opțiunile avansate</string>

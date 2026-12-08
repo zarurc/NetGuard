@@ -54,6 +54,58 @@ public class ApplicationEx extends Application {
 
     private Thread.UncaughtExceptionHandler mPrevHandler;
 
+    // Draws a colorPrimaryDark band behind the status bar of an edge-to-edge window.
+    // Used for activities and for full-screen dialogs (e.g. nested PreferenceScreens),
+    // which get their own window and are not covered by the activity callbacks.
+    static void applyStatusBarBackground(Context context, Window window) {
+        TypedValue tv = new TypedValue();
+        context.getTheme().resolveAttribute(R.attr.colorPrimaryDark, tv, true);
+        int colorPrimaryDark = tv.data;
+
+        ViewGroup decor = (ViewGroup) window.getDecorView();
+
+        decor.setBackgroundColor(colorPrimaryDark);
+
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM)
+            window.setStatusBarColor(colorPrimaryDark);
+
+        View statusBarBackground = new View(context);
+        statusBarBackground.setBackgroundColor(colorPrimaryDark);
+        statusBarBackground.setClickable(false);
+        statusBarBackground.setFocusable(false);
+        statusBarBackground.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+
+        FrameLayout.LayoutParams params = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0);
+        params.gravity = Gravity.TOP;
+
+        decor.addView(statusBarBackground, params);
+
+        ViewCompat.setOnApplyWindowInsetsListener(statusBarBackground, new OnApplyWindowInsetsListener() {
+            @NonNull
+            @Override
+            public WindowInsetsCompat onApplyWindowInsets(@NonNull View v, @NonNull WindowInsetsCompat insets) {
+                Insets bars = insets.getInsets(WindowInsetsCompat.Type.statusBars() | WindowInsetsCompat.Type.displayCutout());
+                ViewGroup.LayoutParams lparams = v.getLayoutParams();
+                if (lparams.height != bars.top) {
+                    lparams.height = bars.top;
+                    v.setLayoutParams(lparams);
+                }
+                return insets;
+            }
+        });
+
+        ViewCompat.requestApplyInsets(statusBarBackground);
+    }
+
+    // The decor is colorPrimaryDark (see above), so content needs its own background
+    static void applyContentBackground(Context context, View content) {
+        SharedPreferences prefs = PreferenceManager.getDefaultSharedPreferences(context);
+        boolean dark = prefs.getBoolean("dark_theme", false);
+        content.setBackgroundColor(dark
+                ? ContextCompat.getColor(context, R.color.color_background_dark)
+                : ContextCompat.getColor(context, R.color.color_background_light));
+    }
+
     @Override
     public void onCreate() {
         super.onCreate();
@@ -80,54 +132,10 @@ public class ApplicationEx extends Application {
         registerActivityLifecycleCallbacks(new ActivityLifecycleCallbacks() {
             @Override
             public void onActivityCreated(@NonNull Activity activity, @Nullable Bundle savedInstanceState) {
-                TypedValue tv = new TypedValue();
-                activity.getTheme().resolveAttribute(R.attr.colorPrimaryDark, tv, true);
-                int colorPrimaryDark = tv.data;
-
-                Window window = activity.getWindow();
-                ViewGroup decor = (ViewGroup) window.getDecorView();
-
-                //WindowCompat.setDecorFitsSystemWindows(window, false);
-
-                decor.setBackgroundColor(colorPrimaryDark);
-
-                if (Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM)
-                    window.setStatusBarColor(colorPrimaryDark);
-
-                View statusBarBackground = new View(activity);
-                statusBarBackground.setBackgroundColor(colorPrimaryDark);
-                statusBarBackground.setClickable(false);
-                statusBarBackground.setFocusable(false);
-                statusBarBackground.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
-
-                FrameLayout.LayoutParams params = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0);
-                params.gravity = Gravity.TOP;
-
-                decor.addView(statusBarBackground, params);
-
-                ViewCompat.setOnApplyWindowInsetsListener(statusBarBackground, new OnApplyWindowInsetsListener() {
-                    @NonNull
-                    @Override
-                    public WindowInsetsCompat onApplyWindowInsets(@NonNull View v, @NonNull WindowInsetsCompat insets) {
-                        Insets bars = insets.getInsets(WindowInsetsCompat.Type.statusBars() | WindowInsetsCompat.Type.displayCutout());
-                        ViewGroup.LayoutParams lparams = v.getLayoutParams();
-                        if (lparams.height != bars.top) {
-                            lparams.height = bars.top;
-                            v.setLayoutParams(lparams);
-                        }
-                        return insets;
-                    }
-                });
-
-                ViewCompat.requestApplyInsets(statusBarBackground);
-
-                SharedPreferences prefs = PreferenceManager.getDefaultSharedPreferences(activity);
-                boolean dark = prefs.getBoolean("dark_theme", false);
+                applyStatusBarBackground(activity, activity.getWindow());
 
                 View content = activity.findViewById(android.R.id.content);
-                content.setBackgroundColor(dark
-                        ? ContextCompat.getColor(activity, R.color.color_background_dark)
-                        : ContextCompat.getColor(activity, R.color.color_background_light));
+                applyContentBackground(activity, content);
 
                 int initPadLeft = content.getPaddingLeft();
                 int initPadTop = content.getPaddingTop();

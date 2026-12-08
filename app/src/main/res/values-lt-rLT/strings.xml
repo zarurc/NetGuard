@@ -196,7 +196,6 @@ Jūsų interneto duomenų srautas nėra siunčiamas į jokį nuotolinį VPN serv
     <string name="msg_queue">NetGuard užimta</string>
     <string name="msg_update">Yra prieinamas naujinys, bakstelėkite atsisiuntimui</string>
     <string name="msg_usage">Galite leisti (žalia) ar užblokuoti (raudona) Wi-Fi ir mobiliųjų duomenų prieigą spustelėdami piktogramas šalia programos</string>
-    <string name="msg_fairemail">Jei įdiegėte NetGuard norėdami apsaugoti savo privatumą, galbūt sudomins <a href="https://email.faircode.eu/">FairEmail</a>, privatumą sauganti atvirojo kodo elektroninio pašto programa</string>
     <string name="msg_whitelist">Interneto prieiga yra leidžiama automatiškai (juodojo sąrašo režimas), tai gali būti keičiama nustatymuose</string>
     <string name="msg_push">Įeinantys (momentiniai) pranešimai daugiausiai valdomi sisteminių Play paslaugų, kurioms automatiškai leidžiama interneto ryšio prieiga</string>
     <string name="msg_system">Visų (sisteminių) programų valdymas gali būti įjungtas nustatymuose</string>

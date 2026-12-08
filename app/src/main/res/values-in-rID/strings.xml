@@ -196,7 +196,6 @@ Lalu lintas internet Anda tidak akan dikirim ke server VPN eksternal.</string>
     <string name="msg_queue">NetGuard sedang sibuk</string>
     <string name="msg_update">Pembaruan tersedia, ketuk untuk mengunduh</string>
     <string name="msg_usage">Anda dapat mengizinkan (hijau kehijauan) atau menolak (kemerahan) Wi-Fi atau akses internet seluler dengan mengetuk ikon di sebelah aplikasi</string>
-    <string name="msg_fairemail">Jika Anda memasang NetGuard untuk melindungi privasi Anda, Anda mungkin juga tertarik dengan <a href="https://email.faircode.eu/">FairEmail</a>, aplikasi surel sumber terbuka ramah privasi</string>
     <string name="msg_whitelist">Akses internet diizinkan secara bawaan (mode daftar hitam), ini bisa diubah di pengaturan</string>
     <string name="msg_push">Pesan masuk (push) umumnya ditangani oleh komponen sistem layanan Play, yang secara bawaan diizinkan mengakses internet</string>
     <string name="msg_system">Mengelola semua apl (sistem) bisa diaktifkan di pengaturan</string>

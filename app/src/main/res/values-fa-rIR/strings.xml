@@ -187,7 +187,6 @@
     <string name="msg_inactive">اتصال فعال اینترنت موجود نیست</string>
     <string name="msg_queue">NetGuard مشغول است</string>
     <string name="msg_update">به‌روزرسانی موجود است، برای بارگیری لمس کنید</string>
-    <string name="msg_fairemail">اگر شما NetGuard را برای حفاظت از حریم خصوصی خود نصب کرده‌اید شاید به <a href="https://email.faircode.eu/">FairEmail</a> نیز علاقه مند باشید، یک برنامه ایمیل، منبع باز و نیز دوستدار حریم خصوصی</string>
     <string name="msg_issue">لطفاً مشکل را شرح داده و به زمان مشکل نیز اشاره کنید:</string>
     <string name="msg_vpn_cancelled">اتصال VPN لغو شد\n آیا شما یک VPN دیگر را به عنوان همیشه-روشن پیکربندی کرده‌اید؟</string>
     <string name="msg_unavailable">این ویژگی در این نسخه اندروید در دسترس نیست</string>

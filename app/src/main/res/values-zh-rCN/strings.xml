@@ -204,7 +204,6 @@
     <string name="msg_queue">NetGuard正忙</string>
     <string name="msg_update">现可更新NetGuard，请点击下载</string>
     <string name="msg_usage">您可以点击应用旁的图标来允许（绿色）或禁止（红色）Wi-Fi或移动网络连接</string>
-    <string name="msg_fairemail">如果您是为了保护隐私而安装NetGuard的，你也许会对<a href="https://email.faircode.eu/">FairEmail</a>感兴趣。FairEmail是个开源、隐私友好的电子邮件应用。</string>
     <string name="msg_whitelist">默认允许网络连接（黑名单模式）。此设定可在设置中更改</string>
     <string name="msg_push">大部分通知推送由系统Play服务发出，因此Play服务默认允许连接网络</string>
     <string name="msg_system">您可在高级选项中启用管理系统应用</string>
