@@ -196,7 +196,6 @@ Bu yüzden bir sonraki diyalogda lütfen VPN bağlantısına izin verin.
     <string name="msg_queue">NetGuard meşgul</string>
     <string name="msg_update">Güncelleme mevcut, indirmek için dokunun</string>
     <string name="msg_usage">Uygulamanın yanındaki simgelere dokunarak kablosuz veya mobil veri erişimine izin verip (yeşil) engelleyebilirsiniz (kırmızı)</string>
-    <string name="msg_fairemail">Gizliliğinizi korumak için NetGuard yüklediyseniz, açık kaynaklı, gizlilik dostu eposta uygulaması olan <a href="https://email.faircode.eu/">FairEmail</a> ilginizi çekebilir</string>
     <string name="msg_whitelist">İnternet erişimine varsayılan olarak izin verilir (karaliste), bu ayarlardan değiştirilebilir</string>
     <string name="msg_push">Gelen (anlık) iletiler genellikle internet erişimi varsayılan olarak verilen Play hizmetleri tarafından yönetilir</string>
     <string name="msg_system">Tüm uygulamaların (sistem) yönetimi ayarlardan etkinleştirilebilir</string>

@@ -200,7 +200,6 @@
     <string name="msg_queue">NetGuard está ocupado</string>
     <string name="msg_update">Atualização disponível, toque para descarregar</string>
     <string name="msg_usage">Pode permitir (esverdeado) ou negar (avermelhado) o acesso Wi-Fi ou aos dados móveis tocando nos ícones ao lado de uma aplicação</string>
-    <string name="msg_fairemail">Se instalou o NetGuard para proteger a sua privacidade, poderá estar também interessado em <a href="https://email.faircode.eu/">FairEmail</a>, uma aplicação de e-mail, de código aberto e amiga da privacidade</string>
     <string name="msg_whitelist">Acesso à internet é permitido por omissão, isto pode ser mudado nas definições</string>
     <string name="msg_push">Mensagens push são geridas principalmente pelo componente de serviço do Play, a que é permitido o acesso à internet por omissão</string>
     <string name="msg_system">A gestão de todas as aplicações de sistema pode ser ativada nas definições</string>

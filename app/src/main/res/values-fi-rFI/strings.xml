@@ -194,7 +194,6 @@
     <string name="msg_queue">NetGuard on varattu</string>
     <string name="msg_update">Päivitys saatavilla, valitse ladataksesi</string>
     <string name="msg_usage">Voit sallia (vihertävä) tai estää (punertava) sovelluksen pääsyn internetiin Wi-Fi- tai mobiiliverkon kautta sovelluksen vieressä olevista kuvakkeista</string>
-    <string name="msg_fairemail">Jos asensit NetGuardin suojellaksesi yksityisyyttäsi, voit olla kiinnostunut myös <a href="https://email.faircode.eu/">FairEmailista</a>, avoimen lähdekoodin, yksityisyysystävällisestä sähköpostisovelluksesta</string>
     <string name="msg_whitelist">Internetyhteys on sallittu oletuksena (musta lista -tila), tämän voi muuttaa asetuksista</string>
     <string name="msg_push">Järjestelmäsovellus Play Palvelut käsittelee pääsääntöisesti saapuvat (push) viestit ja sen pääsy internetiin on sallittu oletuksena</string>
     <string name="msg_system">Kaikkien sovellusten (myös järjestelmäsovellusten) hallinnoinnin voi ottaa käyttöön asetuksista</string>

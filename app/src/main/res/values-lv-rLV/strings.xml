@@ -196,7 +196,6 @@ Tava interneta datu plūsma netiks sūtīta uz kādu ārējo VPN serveri.</strin
     <string name="msg_queue">NetGuard ir aizņemts</string>
     <string name="msg_update">Atjauninājums ir pieejams, spied, lai lejuplādētu</string>
     <string name="msg_usage">Tu vari atļaut (zaļš simbols) vai aizliegt (sārts simbols) Wi-Fi vai mabilo datu plūsmu pārslēdzot tīkla simbolus pretī katrai lietotnei</string>
-    <string name="msg_fairemail">Ja esi instalējis NetGuard, lai aizsargātu savu privātumu, Tu varētu būt ieinteresēts arī <a href="https://email.faircode.eu/">FairEmail</a>, draudzīgā, atvērtā koda e-pasta lietotnē</string>
     <string name="msg_whitelist">Interneta piekļuve ir iespējota pēc noklusējuma (melnā saraksta režīms), to var mainīt iestatījumos</string>
     <string name="msg_push">Ienākošos (push) paziņojumus pārsvarā gadījumu apstrādā sistēmas komponente \"Play services\", kurai interneta piekļuve pēc noklusējuma ir atļauta</string>
     <string name="msg_system">Iestatījumos ir iespējama visu (sistēmas) lietotņu pārvaldība</string>

@@ -197,7 +197,6 @@ Váš internetový provoz není odesílán žádnému vzdálenému VPN serveru.<
     <string name="msg_queue">NetGuard je zaneprázdněn</string>
     <string name="msg_update">Aktualizace k dispozici, stiskněte pro stažení</string>
     <string name="msg_usage">Můžete povolit (zelená) nebo zakázat (červená) přístup k internetu pro Wi-Fi či mobilní připojení stisknutím ikon vedle aplikace</string>
-    <string name="msg_fairemail">Pokud jste si NetGuard nainstalovali aby chránil vaše soukromí, mohl by vás zaujmout i <a href="https://email.faircode.eu/">FairEmail</a>, e-mailový klient s otevřeným kódem zaměřený na soukromí</string>
     <string name="msg_whitelist">Přístup k internetu je ve výchozím stavu povolený (režim černé listiny), může být změněno v nastavení</string>
     <string name="msg_push">Příchozí (push) zprávy jsou většinou zpracovány systémovou součástí služeb Play, která má ve výchozím stavu internetový přístup povolený</string>
     <string name="msg_system">Správu všech (systémových) aplikací lze povolit v nastavení</string>

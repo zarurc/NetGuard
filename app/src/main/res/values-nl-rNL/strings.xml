@@ -195,7 +195,6 @@ Je internetverkeer wordt niet naar een externe VPN-server gestuurd.</string>
     <string name="msg_queue">NetGuard is bezig</string>
     <string name="msg_update">Update beschikbaar, tik om te downloaden</string>
     <string name="msg_usage">Je kunt wifi of mobiel internet toestaan (groenachtig) of weigeren (roodachtig) door op de pictogrammen naast een app te tikken</string>
-    <string name="msg_fairemail">Heb je NetGuard geïnstalleerd om je privacy te beschermen? Dan ben je misschien ook geïnteresseerd in <a href="https://email.faircode.eu/">FairEmail</a>: een open source en privacyvriendelijke e-mailapp</string>
     <string name="msg_whitelist">Internettoegang is standaard toegestaan (blacklist-modus), dit kan worden gewijzigd in de instellingen</string>
     <string name="msg_push">Inkomende (push) berichten worden meestal afgehandeld door de systeemcomponent Play-services, die standaard internettoegang is toegestaan</string>
     <string name="msg_system">Het beheren van alle (systeem) apps kan worden ingeschakeld in de instellingen</string>

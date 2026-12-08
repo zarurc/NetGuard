@@ -205,7 +205,6 @@ Buna görə də, zəhmət olmasa növbəti dialoqda VPN bağlantısına icazə v
     <string name="msg_queue">NetGuard məşğuldur</string>
     <string name="msg_update">Güncəlləmə var, endirmək üçün toxunun</string>
     <string name="msg_usage">Tətbiqin yanındakı nişanlara toxunaraq Wi-Fi və ya mobil internet müraciətinə icazə verə (yaşılımtıl) və ya rədd edə (qırmızımtıl) bilərsiniz</string>
-    <string name="msg_fairemail">Gizliliyinizi qorumaq üçün NetGuard-ı quraşdırmısınızsa, açıq mənbəli, gizlilik dostu e-poçt tətbiqi olan <a href="https://email.faircode.eu/">FairEmail</a> ilə maraqlana bilərsiniz</string>
     <string name="msg_whitelist">İlkin olaraq (qara siyahı rejimi) internetə müraciətə icazə verildi, bu, tənzimləmələrdə dəyişdirilə bilər</string>
     <string name="msg_push">Gələn (ani) mesajlar əsasən sistem komponenti olan Play xidmətləri tərəfindən idarə olunur və bu xidmətlərin ilkin olaraq internetə müraciətinə icazə verilir</string>
     <string name="msg_system">Bütün (sistem) tətbiqlərinin idarə edilməsi tənzimləmələrdə fəallaşdırıla bilər</string>

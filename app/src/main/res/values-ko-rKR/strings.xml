@@ -197,7 +197,6 @@
     <string name="msg_queue">NetGuard가 사용 중입니다</string>
     <string name="msg_update">업데이트 이용 가능, 눌러서 다운로드하세요</string>
     <string name="msg_usage">앱 옆에 있는 아이콘을 눌러 Wi-Fi 또는 모바일 인터넷 접속을 허용(초록) 또는 거부(빨강)할 수 있습니다.</string>
-    <string name="msg_fairemail">개인정보를 보호하기 위하여 NetGuard를 설치하셨다면, 개인정보 보호를 중시하는 오픈소스 메일 앱인 <a href="https://email.faircode.eu/">FairEmail</a>에도 흥미를 가지실 것 같습니다</string>
     <string name="msg_whitelist">인터넷 접근은 기본적으로 허용됩니다(차단 목록 모드). 설정에서 이를 변경할 수 있습니다.</string>
     <string name="msg_push">대부분의 수신되는 (푸시) 메시지는 기본적으로 인터넷 접근이 허용되는 Play 서비스 시스템 구성 요소에 의해 처리됩니다.</string>
     <string name="msg_system">모든 (시스템) 앱 관리는 설정에서 켤 수 있습니다.</string>
